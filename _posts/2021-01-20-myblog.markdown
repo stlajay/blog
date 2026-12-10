@@ -62,7 +62,7 @@ sudo rpm -ivh app.rpm
 
 AppImage: Download and use as it is.
 
-Tarball (tar files packages), [demo](https://youtu.be/)
+Tarball (tar files packages), [demo](https://youtu.be/3z3Tu8qjqws?si=uJU5bfc5Pblxn2hT)
 {% highlight bash %}
 tar -xvf app.tar.gz (any tar file but it should be software file)
 cd app/
