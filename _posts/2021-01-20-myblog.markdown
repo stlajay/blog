@@ -1,0 +1,87 @@
+---
+layout: post
+title:  "My first post"
+date:   2020-01-18 +0530
+categories: jekyll update
+tags:
+  - Linux 
+---
+
+`GRAPHICAL` OR `COMMAND LINE` (interface) <- `LINUX` (OS) <- `MACHINE` (computer) <- `FLOW OF ELECTRIC CURRENT` (charge) <- `ELECTRON`
+
+### `LINUX COMMANDS`
+
+`DEBIAN COMMANDS`
+
+{% highlight bash %}
+sudo apt update; sudo apt upgrade
+{% endhighlight %}
+
+ `ARCH COMMANDS`
+
+{% highlight bash %}
+sudo pacman -Syu
+{% endhighlight %}
+
+ `FEDORA COMMANDS`
+
+{% highlight bash %}
+sudo dnf check-update; sudo dnf update
+sudo dnf install https://mirrors.rpmfusion.org/free/fedora/rpmfusion-free-release-$(rpm -E %fedora).noarch.rpm https://mirrors.rpmfusion.org/nonfree/fedora/rpmfusion-nonfree-release-$(rpm -E %fedora).noarch.rpm 
+sudo dnf update @core
+sudo dnf check-update; sudo dnf update
+sudo dnf install https://download1.rpmfusion.org/nonfree/fedora/rpmfusion-nonfree-release-$(rpm -E %fedora).noarch.rpm 
+sudo dnf install https://download1.rpmfusion.org/free/fedora/rpmfusion-free-release-$(rpm -E %fedora).noarch.rpm
+sudo dnf update
+sudo dnf update --refresh
+{% endhighlight %}
+
+### `LINUX INSTALL GUIDE`
+
+Let the Linux application or package type as 'app' for install guide.
+For `Debian`:
+{% highlight bash %}
+sudo apt install app
+{% endhighlight %}
+
+In `Arch`, search and install app:
+{% highlight bash %}
+pacman -Ss app
+sudo pacman -S app
+{% endhighlight %}
+
+And `Fedora` , search and install
+{% highlight bash %}
+dnf search app
+sudo dnf install app
+{% endhighlight %}
+OR
+{% highlight bash %}
+sudo rpm -ivh app.rpm
+{% endhighlight %}
+
+AppImage: Download and use as it is.
+
+Tarball (tar files packages), [demo](https://youtu.be/)
+{% highlight bash %}
+tar -xvf app.tar.gz (any tar file but it should be software file)
+cd app/
+sudo mv app/ /opt/ (moving app folder to opt/)
+sudo chmod +x /app/../../app_file (app_file is executable file to launch the app)
+sudo ln -s /opt/app/../app_file /usr/local/bin/app_file 
+{% endhighlight %}
+
+{% highlight txt %}
+[Desktop Entry]
+Version=1.0
+Type=Application
+Name=AppName
+Comment=about_app
+Exec=/../../app_file
+Icon=/opt/app/../app_file_icon
+Path=
+Terminal=false
+StartupNotify=true
+{% endhighlight %}
+
+*Happy hacking* :)
